@@ -1,0 +1,9 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ru.agentiii/ai-agent-marketplace",
+  "title": "Агенты ИИ · Russian AI Agent Marketplace",
+  "description": "Find AI agents, workflows, digital departments and guides in Russian. Compare tools before a pilot.",
+  "version": "1.0.0",
+  "websiteUrl": "https://agentiii.ru/mcp/",
+  "remotes": [{"type":"streamable-http","url":"https://agentiii.ru/mcp/"}]
+}
