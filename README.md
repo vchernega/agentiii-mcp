@@ -38,3 +38,8 @@
 
 [Запись в официальном реестре MCP](https://registry.modelcontextprotocol.io/v0.1/servers/ru.agentiii%2Fai-agent-marketplace/versions/latest)
 
+## Как выбрать MCP
+
+Для поиска по задаче вызовите `find_mcp` с аргументами `{"query":"CRM","limit":3}`. Для поиска конкретного подключения передайте его точный домен или идентификатор из [списка подключений](CONNECTIONS.ru.md). Указание фильтров ограничивает выдачу связанными проектами общей команды. Показывайте это пользователю вместе с результатом.
+
+[Предложить агента или MCP для проверки](https://agentiii.ru/submit/) · [Условия использования](https://agentiii.ru/terms/) · Другие каталоги инструментов · <a href="https://toolindex.org/" rel="nofollow">ToolIndex</a>
