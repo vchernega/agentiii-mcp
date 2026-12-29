@@ -4,6 +4,10 @@
 
 Другие каталоги инструментов · <a href="https://toolindex.org/" rel="nofollow">ToolIndex</a>
 
+<a href="https://bestagent-ai.com/discovery/status/project-agentiii-ru" rel="nofollow"><img src="https://bestagent-ai.com/discovery/badge/project-agentiii-ru.svg?v=1" alt="Результат проверки подключения к MCP Агенты ИИ"></a>
+
+Если для задачи нужен MCP-сервер, в <a href="https://bestagent-ai.com/discovery/" rel="nofollow">BestAgent Discovery</a> можно сравнить до трёх вариантов по способу подключения, авторизации и источникам. У каталогов общий владелец. Значок выше показывает результат запроса списка инструментов. Безопасность и качество их работы проверяйте отдельно.
+
 ## Как подключиться
 
 В клиенте с поддержкой Streamable HTTP укажите адрес `https://agentiii.ru/mcp/`. Ключ не требуется. [Примеры и настройка](https://agentiii.ru/mcp/).
