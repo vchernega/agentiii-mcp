@@ -1,5 +1,7 @@
 # Агенты ИИ
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-vchernega-agentiii-mcp-93cd6dca/badge.svg)](https://www.tensorblock.co/mcp/servers/github-vchernega-agentiii-mcp-93cd6dca)
+
 Клиент MCP для [русскоязычного каталога ИИ-агентов](https://agentiii.ru/). Помогает найти агента, сравнить два решения и подобрать инструкцию на русском языке. Для работы нужен доступ к сети. Клиент не запускает выбранных агентов и не оформляет заказы.
 
 ## Как подключиться
